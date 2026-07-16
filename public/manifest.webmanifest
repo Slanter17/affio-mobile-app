@@ -1,0 +1,10 @@
+{
+  "name": "Affio",
+  "short_name": "Affio",
+  "description": "Affiliate marketing made simple for creators and brands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary"
+}
